@@ -1,0 +1,1 @@
+run_id,mode,traffic_load,packet_count,packets_received,packets_lost,pdr_percent,throughput_bps,rtt_ms,mean_rssi_dbm,retransmissions,processing_time_ms,measurement_type,notes
